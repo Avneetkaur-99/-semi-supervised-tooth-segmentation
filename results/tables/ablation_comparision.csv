@@ -1,0 +1,4 @@
+Model,Confidence Threshold,Test Dice,Test IoU
+Supervised U-Net,N/A,0.920266,0.853645
+Semi-supervised U-Net,0.90,0.911539,0.838092
+Semi-supervised U-Net,0.95,0.922832,0.857626

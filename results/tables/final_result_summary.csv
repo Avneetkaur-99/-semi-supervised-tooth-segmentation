@@ -1,0 +1,6 @@
+Experiment,Model,Dice,IoU
+Full-label,Supervised U-Net,0.920266,0.853645
+Full-label,Semi-supervised (0.90),0.911539,0.838092
+Full-label,Semi-supervised (0.95),0.922832,0.857626
+10% labels,Supervised U-Net,0.883809,0.792027
+10% labels,Semi-supervised,0.898381,0.815733
