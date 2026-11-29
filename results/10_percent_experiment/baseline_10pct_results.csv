@@ -1,0 +1,2 @@
+Model,Labelled Images,Unlabelled Images,Test Dice,Test IoU
+10% Supervised U-Net,60,0,0.8838086016476154,0.7920273877680302
